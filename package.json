@@ -37,13 +37,13 @@
 		"@actions/github": "^9.1.1",
 		"@actions/glob": "^0.7.0",
 		"@actions/io": "^3.0.2",
-		"minimatch": "^10.2.5"
+		"minimatch": "^11.0.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.2",
 		"@types/jest": "^30.0.0",
 		"@types/node": "^26.1.0",
-		"@vercel/ncc": "^0.44.1",
+		"@vercel/ncc": "^0.45.0",
 		"concurrently": "^10.0.3",
 		"husky": "^9.1.7",
 		"jest": "^30.4.2",
